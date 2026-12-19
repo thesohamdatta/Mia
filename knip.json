@@ -1,7 +1,7 @@
 {
   "$schema": "https://knip.dev/schema.json",
-  "entry": ["core/**/*.test.ts"],
-  "project": ["core/**/*.ts", "scripts/**/*.ts"],
+  "entry": ["core/cli/index.ts!", "core/**/*.test.ts"],
+  "project": ["core/**/*.ts!", "!core/**/*.test.ts!", "scripts/**/*.ts"],
   "rules": {
     "dependencies": "warn",
     "devDependencies": "warn",
