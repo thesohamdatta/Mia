@@ -130,7 +130,6 @@ export async function executeSkillDefinition(
     args,
     context,
     definition.manifest.name,
-    definition.manifest,
-    undefined
+    definition.manifest
   );
 }
