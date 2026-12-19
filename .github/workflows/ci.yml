@@ -41,7 +41,9 @@ jobs:
         run: bun run typecheck
 
       - name: Check unused code
-        run: bun run knip
+        run: |
+          bun run knip
+          bun run knip --production
 
       - name: Validate documentation
         run: |
