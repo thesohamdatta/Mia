@@ -37,7 +37,7 @@ The host still owns its model loop, tool routing, and session lifecycle. MIA sup
 | UnifiedStore | Persists project events through the local JSONL-backed store. |
 | Work and verification modules | Persist durable work lifecycle data and the results of configured checks. |
 
-The registry is explicit in `core/skills/index.ts`. The runtime does not infer the available CLI surface by scanning Markdown files.
+The registry is explicit in `core/skills/index.ts`. The runtime does not infer the available CLI surface by scanning Markdown files. Each registration also declares its top-level help group; the CLI lists commands from that same registry in registration order within each group. Add the skill once, then verify discovery with `mia --help`.
 
 ## Skill execution
 
