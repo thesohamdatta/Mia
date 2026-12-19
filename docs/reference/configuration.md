@@ -13,7 +13,7 @@ The active MIA CLI has a deliberately small configuration contract. This page do
 
 Set `MIA_DIR` to choose the root directory for MIA's local state. When the variable is unset, MIA defaults to `~/.mia`.
 
-The runtime derives its state paths from that root, including project records, memory, skills, and sessions.
+Mia stores project state under `$MIA_DIR/projects/` and long-term memory in `$MIA_DIR/memory.md`. When `MIA_DIR` is unset, both paths are relative to `~/.mia`.
 
 Example for a temporary shell session:
 
