@@ -43,10 +43,8 @@ describe('skill execution lifecycle', () => {
       },
       config: {
         miaDir: join(testDir, '.mia'),
-        skillsDir: join(testDir, '.mia', 'skills'),
         projectsDir: join(testDir, '.mia', 'projects'),
         memoryFile: join(testDir, '.mia', 'memory.md'),
-        sessionsDir: join(testDir, '.mia', 'sessions'),
       },
     };
   }
