@@ -31,6 +31,6 @@ Project event data is stored beneath the configured projects directory. The curr
 
 ## Configuration contract
 
-For runtime paths, the active CLI reads `MIA_DIR`; when it is unset, MIA defaults to `~/.mia`. Project, memory, skill, and session paths are derived from that root. The unused JSON loader and daemon-only settings have been removed rather than presenting them as supported configuration options.
+For runtime paths, the active CLI reads `MIA_DIR`; when it is unset, MIA defaults to `~/.mia`. Project and memory paths are derived from that root. The unused JSON loader and daemon-only settings have been removed rather than presenting them as supported configuration options.
 
 When configuration behaviour changes, update this page only after tracing the active execution path and its tests.
