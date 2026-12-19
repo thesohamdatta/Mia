@@ -68,10 +68,8 @@ describe('Ship skill runtime', () => {
       grantedTools: [],
       config: {
         miaDir: '/tmp/mia',
-        skillsDir: '/tmp/mia/skills',
         projectsDir,
         memoryFile: '/tmp/mia/memory.md',
-        sessionsDir: '/tmp/mia/sessions',
       },
     };
   }

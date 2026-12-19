@@ -15,10 +15,8 @@ function getConfig(): AppConfig {
   const miaDir = getMiaDir();
   return {
     miaDir,
-    skillsDir: join(miaDir, 'skills'),
     projectsDir: join(miaDir, 'projects'),
     memoryFile: join(miaDir, 'memory.md'),
-    sessionsDir: join(miaDir, 'sessions'),
   };
 }
 

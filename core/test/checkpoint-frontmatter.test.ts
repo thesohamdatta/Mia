@@ -30,10 +30,8 @@ function context(projectsDir: string): ExecutionContext {
     grantedTools: [],
     config: {
       miaDir: projectsDir,
-      skillsDir: join(projectsDir, 'skills'),
       projectsDir,
       memoryFile: join(projectsDir, 'memory.md'),
-      sessionsDir: join(projectsDir, 'sessions'),
     },
   };
 }

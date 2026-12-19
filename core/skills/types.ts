@@ -49,10 +49,8 @@ export interface EvidenceRecord {
 
 export interface AppConfig {
   miaDir: string;
-  skillsDir: string;
   projectsDir: string;
   memoryFile: string;
-  sessionsDir: string;
 }
 
 export interface SkillExecutor {
